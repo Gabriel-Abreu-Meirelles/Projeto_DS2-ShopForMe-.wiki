@@ -1,5 +1,3 @@
-Welcome to the Projeto_DS2-ShopForMe- wiki!
-
 Integrantes do Grupo desenvolvimento II
 
 Nome: Francisco Fabricio Soares
