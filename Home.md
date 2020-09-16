@@ -1,5 +1,13 @@
 Welcome to the Projeto_DS2-ShopForMe- wiki!
-ShopForMe será um app para delivery de compras, 
-seguindo o primeiro tema proposto para a criação do projeto:
-'Tema 1 - Alguém compra "Coisas" de Outro Alguém mediante a pagamento e responsabilização de entrega destas "Coisas"'
-O app seguira a proposta que o app estará vinculado a um mercado especifico q também será responsável pela entrega dos produtos
+
+Integrantes do Grupo desenvolvimento II
+
+Nome: Francisco Fabricio Soares
+
+Nome: Gabriel de Abreu Meirelles
+
+Nome: Welker Silverio De Campos
+
+Tema: 1 - 'Alguém Compra coisas de outro alguém mediante a pagamento e responsabilidade de entrega dessas coisas.
+
+O Shop For Me é um app que oferece produtos de mercado. Diferente de app de supermercado convencionais, pessoas realiza compra pelo app e recebe seus produtos em casa. Com esse modelo de negócio, o facilitamos a vida de nossos cliente, nada de perder tempo andando em supermercado. O nosso papel é realizar o intermédio de cliente e supercado.
