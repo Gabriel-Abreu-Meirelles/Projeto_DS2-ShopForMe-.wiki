@@ -1,1 +1,1 @@
-![modelo de negócios - processos](https://user-images.githubusercontent.com/65908458/92311637-17fc6480-ef8f-11ea-9b68-d346f86031e8.jpeg)
+![Diagrama em branco (6)](https://user-images.githubusercontent.com/65908458/95397996-13530500-08db-11eb-8eca-0c9c9fe552b4.jpeg)
