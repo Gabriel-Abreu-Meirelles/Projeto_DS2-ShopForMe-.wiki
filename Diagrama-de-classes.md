@@ -1,2 +1,2 @@
-# Diagrama de classes
-![](https://github.com/welker-campos/Projeto-Desenvolvimento-II/blob/master/Diagrama%20de%20Class_forMe.PNG)
+# Diagrama de classes de dominio
+![Diagrama de classes](https://user-images.githubusercontent.com/65908458/95384824-8a7c9f00-08c3-11eb-93ca-4f27374efa64.jpeg)
