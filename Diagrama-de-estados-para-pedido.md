@@ -1,3 +1,4 @@
-![WhatsApp Image 2020-09-15 at 22 23 18](https://user-images.githubusercontent.com/65908458/93282137-152a1c80-f7a4-11ea-9a0c-ba1056f170a2.jpeg)
-
 Diagrama de estados para pedido
+
+![digrama de estados](https://user-images.githubusercontent.com/65908458/95392256-cf5a0300-08ce-11eb-8684-5cef8222c614.jpeg)
+
