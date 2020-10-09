@@ -1,4 +1,4 @@
-![Diagrama de classes](https://user-images.githubusercontent.com/65908458/95384824-8a7c9f00-08c3-11eb-93ca-4f27374efa64.jpeg)
+![diagrama de classe de dominio](https://user-images.githubusercontent.com/65908458/95639235-087ca980-0a6e-11eb-9512-d9ecd5731165.jpeg)
 
 para a elaboração desde diagrama foi utilizado padrão de analize:
 
