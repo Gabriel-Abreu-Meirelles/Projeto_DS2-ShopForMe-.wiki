@@ -1,4 +1,4 @@
 diagrama de caso de uso
 
-![Diagrama em branco (5)](https://user-images.githubusercontent.com/65908458/95396971-827b2a00-08d8-11eb-8c77-8cd2a11bd33c.jpeg)
+![Diagrama em branco (5)](https://user-images.githubusercontent.com/8601168/95668521-85ca1c00-0b4b-11eb-97f6-4901440b4968.png)
 
