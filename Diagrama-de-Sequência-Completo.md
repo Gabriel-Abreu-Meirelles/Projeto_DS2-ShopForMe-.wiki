@@ -1,1 +1,0 @@
-![Diagrama de Sequência Completo](https://github.com/welker-campos/Projeto-Desenvolvimento-II/blob/master/DiagramaSequenciaCompleto.jpeg)
